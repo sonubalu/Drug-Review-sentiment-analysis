@@ -1,0 +1,17 @@
+# Core data processing
+numpy
+pandas
+
+# Visualization
+matplotlib
+
+# Machine learning and deep learning
+scikit-learn
+tensorflow
+
+# Natural language processing
+nltk
+
+# Notebook environment
+jupyter
+ipykernel
